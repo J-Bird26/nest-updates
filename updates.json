@@ -1,12 +1,22 @@
 {
  "app": "nest",
  "windows": {
-  "version": "0.25.0"
+  "version": "0.26.0"
  },
  "android": {
-  "version": "0.25.0"
+  "version": "0.26.0"
  },
  "notes": [
+  {
+   "v": "0.26.0",
+   "date": "2026-12-24",
+   "title": "Compact to-do lists",
+   "items": [
+    "Today's tasks take two lines each when Today has more than one column. ☰ View on the list switches between 1 line, 2 lines and all details.",
+    "Choose how many of today's tasks show: 5, 10, 20 or all. The rest are one click away.",
+    "The Tasks screen has the same ☰ View button for 1 line, 2 lines or all details."
+   ]
+  },
   {
    "v": "0.25.0",
    "date": "2026-12-24",
@@ -348,15 +358,6 @@
     "Your unread chats on Today, with replies."
    ],
    "only": "windows"
-  },
-  {
-   "v": "0.6.7",
-   "date": "2026-12-14",
-   "title": "Assistant and sidebar",
-   "items": [
-    "Ask the assistant to look things up or make changes, by typing or talking.",
-    "A sidebar on the PC, and find on page."
-   ]
   }
  ]
 }
