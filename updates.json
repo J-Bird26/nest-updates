@@ -1,0 +1,362 @@
+{
+ "app": "nest",
+ "windows": {
+  "version": "0.25.0"
+ },
+ "android": {
+  "version": "0.25.0"
+ },
+ "notes": [
+  {
+   "v": "0.25.0",
+   "date": "2026-12-24",
+   "title": "Movable widgets, update notices, changelog",
+   "items": [
+    "Drag a widget by its title to move it on any page, above or below the page's own content. On the phone, use ⋯ on the widget.",
+    "Put widgets side by side: ⋯ → Columns gives each page 1 to 6 columns. Drag a widget's bottom right corner to make it taller or wider.",
+    "Nest tells you when a new version is out, with what changed. Turn it off in Settings → General.",
+    "Changelog: every version of Nest and what it added.",
+    "After an update, Nest offers to show what's new."
+   ]
+  },
+  {
+   "v": "0.24.1",
+   "date": "2026-12-23",
+   "title": "Small fixes",
+   "items": [
+    "The end-of-day summary waits until you pause, so it no longer opens over something you're dragging or typing.",
+    "A stray scrollbar in the tab row is gone."
+   ]
+  },
+  {
+   "v": "0.24.0",
+   "date": "2026-12-23",
+   "title": "Hark connection",
+   "items": [
+    "Hark can see and change the lists, ClickUp tasks and groceries you tick, through your own private page. Set it up on the PC in Settings → Connections.",
+    "Everything Hark changes is in Changes made, with Undo."
+   ]
+  },
+  {
+   "v": "0.23.1",
+   "date": "2026-12-22",
+   "title": "Habits count only what you did",
+   "items": [
+    "A habit that counts entries from a collection looks at the matching field. Empty, 0, Missed or Skipped doesn't count.",
+    "After a habit's calendar event, Nest asks \"Did you do it?\"",
+    "Fix any day: click it on the habit's 6-month map."
+   ]
+  },
+  {
+   "v": "0.23.0",
+   "date": "2026-12-22",
+   "title": "Widgets on your phone's home screen",
+   "items": [
+    "Today's tasks, habits and quick capture, right on the home screen. Add them from Settings → Layout."
+   ],
+   "only": "android"
+  },
+  {
+   "v": "0.22.0",
+   "date": "2026-12-22",
+   "title": "Home, your own widgets, assistant changes",
+   "items": [
+    "Home: a dashboard with tiles, projects, goals and habits, next to Today.",
+    "Make a widget by describing it, or from menus without an AI key.",
+    "Everything the assistant changed is listed, with Undo."
+   ]
+  },
+  {
+   "v": "0.21.2",
+   "date": "2026-12-19",
+   "title": "The screen stays on while you read",
+   "items": [
+    "Choose for how long in the reader's Aa panel."
+   ]
+  },
+  {
+   "v": "0.21.1",
+   "date": "2026-12-18",
+   "title": "Widgets on any screen",
+   "items": [
+    "Add a widget to Meals, Tasks, a collection or any other screen with 🧩."
+   ]
+  },
+  {
+   "v": "0.21.0",
+   "date": "2026-12-17",
+   "title": "Calibre library",
+   "items": [
+    "Browse, search and filter your Calibre books from a Synology or a folder on the PC, and read them in Nest. Nest only reads it, never changes it."
+   ]
+  },
+  {
+   "v": "0.20.2",
+   "date": "2026-12-17",
+   "title": "ClickUp fix",
+   "items": [
+    "ClickUp tasks no longer show up twice."
+   ]
+  },
+  {
+   "v": "0.20.1",
+   "date": "2026-12-16",
+   "title": "Recipe list",
+   "items": [
+    "Filter, sort and reorder the recipes beside the meal plan."
+   ]
+  },
+  {
+   "v": "0.20.0",
+   "date": "2026-12-16",
+   "title": "Web archive and bookmarks",
+   "items": [
+    "Saved links keep a permanent copy of the page, with highlights and full-text search.",
+    "Folders, tags, reminders, duplicate and broken-link finder, and Raindrop import.",
+    "The browser extension saves files and all open tabs."
+   ]
+  },
+  {
+   "v": "0.19.0",
+   "date": "2026-12-16",
+   "title": "Habit reminders with Nest closed",
+   "items": [
+    "The phone reminds you about habits even when Nest isn't open."
+   ],
+   "only": "android"
+  },
+  {
+   "v": "0.18.1",
+   "date": "2026-12-16",
+   "title": "Tab bar on any side",
+   "items": [
+    "Put the tabs on the left, right, top or bottom.",
+    "Checking off a task no longer jumps to the top of the page."
+   ]
+  },
+  {
+   "v": "0.18.0",
+   "date": "2026-12-16",
+   "title": "ChatGPT and your own tabs",
+   "items": [
+    "Choose Claude or ChatGPT for the assistant.",
+    "Rename, recolor and reorder tabs, and give them your own icons.",
+    "Screens fit the phone better."
+   ]
+  },
+  {
+   "v": "0.17.0",
+   "date": "2026-12-16",
+   "title": "Widgets and Habits",
+   "items": [
+    "Widgets: calculator, sticky notes, timer, weather, unit converter, quote of the day and more.",
+    "Habits: streaks, targets, calendar events, statistics and reports."
+   ]
+  },
+  {
+   "v": "0.16.1",
+   "date": "2026-12-16",
+   "title": "Adjustable panes",
+   "items": [
+    "Resize, move or hide the panes in Tasks and Calendar."
+   ]
+  },
+  {
+   "v": "0.16.0",
+   "date": "2026-12-16",
+   "title": "Tasks and planning",
+   "items": [
+    "A new Tasks screen with your lists and today's calendar, and Plan my day."
+   ]
+  },
+  {
+   "v": "0.15.1",
+   "date": "2026-12-15",
+   "title": "Calendar planning",
+   "items": [
+    "Tasks without a time wait in a panel beside the calendar, ready to drag in.",
+    "Move time to another project just once."
+   ]
+  },
+  {
+   "v": "0.15.0",
+   "date": "2026-12-15",
+   "title": "CalDAV tasks",
+   "items": [
+    "Connect to-do lists from any CalDAV account.",
+    "Fixed an error on the assistant's second message."
+   ]
+  },
+  {
+   "v": "0.14.0",
+   "date": "2026-12-15",
+   "title": "Time: goals and recaps",
+   "items": [
+    "Goals, breaks, Pomodoro, trends, billing rates and a daily recap with tips."
+   ]
+  },
+  {
+   "v": "0.13.0",
+   "date": "2026-12-15",
+   "title": "Todoist, TickTick and Capacities",
+   "items": [
+    "Keep Todoist or TickTick connected, or copy them in once. Bring in Capacities."
+   ]
+  },
+  {
+   "v": "0.12.1",
+   "date": "2026-12-15",
+   "title": "Inbox folder",
+   "items": [
+    "Files in the inbox folder can add meals, groceries, collection entries and calendar events."
+   ]
+  },
+  {
+   "v": "0.12.0",
+   "date": "2026-12-15",
+   "title": "My Journal connection",
+   "items": [
+    "Your My Journal entries show in Nest as read-only copies, if you turn it on.",
+    "Fixed the inbox folder stopping after the window was closed."
+   ]
+  },
+  {
+   "v": "0.11.1",
+   "date": "2026-12-15",
+   "title": "New day and time reports",
+   "items": [
+    "Screens move to the new day by themselves.",
+    "Time reports as PDF or CSV."
+   ]
+  },
+  {
+   "v": "0.11.0",
+   "date": "2026-12-15",
+   "title": "Browser extensions",
+   "items": [
+    "Save pages, highlights, screenshots, recipes, notes and tasks from Chrome, Edge or Firefox."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.10.0",
+   "date": "2026-12-15",
+   "title": "Calendar events, Littlebird, zoom",
+   "items": [
+    "Add and delete calendar events, with reminders.",
+    "Send a page or task to Littlebird. Nest never reads Littlebird.",
+    "Ctrl + and Ctrl − zoom on the PC."
+   ]
+  },
+  {
+   "v": "0.9.2",
+   "date": "2026-12-15",
+   "title": "Files and ClickUp Chat",
+   "items": [
+    "Paste or attach pictures and files in notes.",
+    "ClickUp Chat on Today."
+   ]
+  },
+  {
+   "v": "0.9.1",
+   "date": "2026-12-15",
+   "title": "Night light",
+   "items": [
+    "Warmer, dimmer pages in the reader at night.",
+    "Cleaner time numbers."
+   ]
+  },
+  {
+   "v": "0.9.0",
+   "date": "2026-12-14",
+   "title": "BirdBrain Mail",
+   "items": [
+    "See unread mail on Today and turn emails into tasks or notes."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.8.0",
+   "date": "2026-12-14",
+   "title": "Time tracking",
+   "items": [
+    "See where your time goes, with focus sessions and break reminders."
+   ]
+  },
+  {
+   "v": "0.7.6",
+   "date": "2026-12-14",
+   "title": "Fabric",
+   "items": [
+    "Bring in your notes and bookmarks from Fabric."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.7.5",
+   "date": "2026-12-14",
+   "title": "Tabs",
+   "items": [
+    "Keep several pages open at once."
+   ]
+  },
+  {
+   "v": "0.7.4",
+   "date": "2026-12-14",
+   "title": "Link mentions",
+   "items": [
+    "Turn plain mentions of a page into links, one by one or all together."
+   ]
+  },
+  {
+   "v": "0.7.3",
+   "date": "2026-12-14",
+   "title": "Automations and forms",
+   "items": [
+    "Set fields, add tasks or show a message when something changes. Forms for quick entries."
+   ]
+  },
+  {
+   "v": "0.7.2",
+   "date": "2026-12-14",
+   "title": "Relations and timeline",
+   "items": [
+    "Two-way links between collections, rollups, formulas and a timeline view."
+   ]
+  },
+  {
+   "v": "0.7.1",
+   "date": "2026-12-14",
+   "title": "Richer pages",
+   "items": [
+    "Type / for toggles, callouts, tables, page cards, live lists and synced blocks."
+   ]
+  },
+  {
+   "v": "0.7.0",
+   "date": "2026-12-14",
+   "title": "Graph, templates, page history",
+   "items": [
+    "See how pages connect, start pages from templates, and restore earlier versions."
+   ]
+  },
+  {
+   "v": "0.6.8",
+   "date": "2026-12-14",
+   "title": "Beeper",
+   "items": [
+    "Your unread chats on Today, with replies."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.6.7",
+   "date": "2026-12-14",
+   "title": "Assistant and sidebar",
+   "items": [
+    "Ask the assistant to look things up or make changes, by typing or talking.",
+    "A sidebar on the PC, and find on page."
+   ]
+  }
+ ]
+}
