@@ -1,12 +1,50 @@
 {
  "app": "nest",
  "windows": {
-  "version": "0.26.0"
+  "version": "0.28.0"
  },
  "android": {
-  "version": "0.26.0"
+  "version": "0.28.0"
  },
  "notes": [
+  {
+   "v": "0.28.0",
+   "date": "2026-12-25",
+   "title": "Pick up where I left off",
+   "items": [
+    "Each project has a running list at the top of its page: your last notes, open questions and next steps. Next steps are ordinary tasks, so they are in Tasks too.",
+    "Home shows the projects you touched last, with your last note and what is still open.",
+    "Quick capture: choose a project, and the thought, question or next step goes straight there.",
+    "Any other page can have a running list too: ⋯ → Keep a running list here.",
+    "Ask the assistant where you left off, or have it add to a project."
+   ]
+  },
+  {
+   "v": "0.27.1",
+   "date": "2026-12-25",
+   "title": "Small text changes",
+   "items": [
+    "Clearer example text in Time and the assistant."
+   ]
+  },
+  {
+   "v": "0.27.0",
+   "date": "2026-12-25",
+   "title": "Gemini",
+   "items": [
+    "Choose Claude, ChatGPT or Gemini for the assistant, in Settings → Connections. Each one keeps its own key.",
+    "Nest asks Google not to keep a log of what you send to Gemini."
+   ]
+  },
+  {
+   "v": "0.26.1",
+   "date": "2026-12-24",
+   "title": "Download page",
+   "items": [
+    "When a new version is out, What's new has a button that opens the download page.",
+    "Bringing in pages from Notion: anything that sounds private starts unticked."
+   ]
+  },
   {
    "v": "0.26.0",
    "date": "2026-12-24",
@@ -325,39 +363,6 @@
    "items": [
     "Set fields, add tasks or show a message when something changes. Forms for quick entries."
    ]
-  },
-  {
-   "v": "0.7.2",
-   "date": "2026-12-14",
-   "title": "Relations and timeline",
-   "items": [
-    "Two-way links between collections, rollups, formulas and a timeline view."
-   ]
-  },
-  {
-   "v": "0.7.1",
-   "date": "2026-12-14",
-   "title": "Richer pages",
-   "items": [
-    "Type / for toggles, callouts, tables, page cards, live lists and synced blocks."
-   ]
-  },
-  {
-   "v": "0.7.0",
-   "date": "2026-12-14",
-   "title": "Graph, templates, page history",
-   "items": [
-    "See how pages connect, start pages from templates, and restore earlier versions."
-   ]
-  },
-  {
-   "v": "0.6.8",
-   "date": "2026-12-14",
-   "title": "Beeper",
-   "items": [
-    "Your unread chats on Today, with replies."
-   ],
-   "only": "windows"
   }
  ]
 }
