@@ -12,8 +12,8 @@ One home for notes, things and tasks, for Windows and Android.
 
 ## Android
 
-1. Download the file that starts with **Nest-Android** and open it.
-2. Tap the **Nest** file inside. If the phone asks, allow installing from your browser or Files app.
+1. On the phone, download the Android file. If it is a zip, open it.
+2. Tap the **.apk** file. If the phone asks, allow installing from your browser or Files app.
 3. Tap **Install**.
 
 Installing over an older version keeps everything you have in Nest. Your notes and settings stay on your own devices and are not part of the download.
