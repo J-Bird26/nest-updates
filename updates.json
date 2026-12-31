@@ -1,12 +1,206 @@
 {
  "app": "nest",
  "windows": {
-  "version": "0.28.0"
+  "version": "0.34.5"
  },
  "android": {
-  "version": "0.28.0"
+  "version": "0.34.5"
  },
  "notes": [
+  {
+   "v": "0.34.5",
+   "date": "2026-12-30",
+   "title": "Read aloud starts on your page",
+   "items": [
+    "The 🔊 Read aloud button in a book now starts on the page you are looking at. Before, it always started at the beginning of the chapter.",
+    "The pages turn along with the voice, so your place in the book moves on too.",
+    "Pause and press it again to go on where the voice stopped. If you turn to another page, it reads on from there.",
+    "When Nest syncs while a book is open, the pages you read after that now count too. Before, your place could go back to where it was at the sync.",
+    "On the PC, writing a note on a passage and looking up a word now open in front of the book instead of behind it.",
+    "On the PC, Nest no longer gets stuck in Time when the computer's clock is set back just past midnight."
+   ]
+  },
+  {
+   "v": "0.34.4",
+   "date": "2026-12-30",
+   "title": "Only the book while you read",
+   "items": [
+    "On the phone an open book now fills the whole screen. Nest's menus, the clock and icons at the top and the phone's buttons at the bottom go away.",
+    "Tap the middle of the page to bring them all back, and tap again to put them away. The words stay where they are.",
+    "Tap the left or right edge, or swipe, to turn the page as before.",
+    "Writing a note on a passage and looking up a word now open in front of the book instead of behind it."
+   ],
+   "only": "android"
+  },
+  {
+   "v": "0.34.3",
+   "date": "2026-12-30",
+   "title": "A day in a new task counts on Today",
+   "items": [
+    "Type a day in the box under Today's to-do list, like \"call the vet friday\", and the task goes to that day. Without a day it stays on the day you are looking at.",
+    "Words that only start like a day, such as \"sunscreen\" or \"money\", are no longer taken for one."
+   ]
+  },
+  {
+   "v": "0.34.2",
+   "date": "2026-12-30",
+   "title": "New tasks keep their words",
+   "items": [
+    "A task added in the box under Today's to-do list was saved with a date as its name when another task was already on the list. It now keeps what you type."
+   ]
+  },
+  {
+   "v": "0.34.1",
+   "date": "2026-12-30",
+   "title": "Synology Chat threads",
+   "items": [
+    "Answer inside a thread in Synology Chat with the ↩ button on a message.",
+    "The Synology Chat box says when there are new replies in threads. Mark those as read in Synology Chat itself.",
+    "Channels you have not joined stay out of the box, and Nest says so before sending when a message is too long for Synology Chat."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.34.0",
+   "date": "2026-12-30",
+   "title": "Synology Chat",
+   "items": [
+    "Connect regular Synology Chat in Settings → Connections. You sign in on your Synology's own page, with your code if it asks for one, and Nest does not read or keep your password.",
+    "Today has a Synology Chat box with your latest conversations and what's unread. Open one to read, reply or mark it read.",
+    "Turn a message into a task, with a button back to Synology Chat, or add it to today's note.",
+    "Nest keeps no copy of your chats, sends only what you confirm, and the assistant sees only what you turn into a task or note.",
+    "Synology has no official connection for this, so an update of Synology Chat can stop it until Nest is updated."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.33.1",
+   "date": "2026-12-29",
+   "title": "Open My Journal and BirdBrain from Nest",
+   "items": [
+    "Click the 📔 Journal or 📬 Mail heading (on Today, in the Library or in Settings → Connections) to open My Journal or BirdBrain Mail itself. If it is already open, it comes to the front.",
+    "On the phone, the 📔 Journal heading opens the My Journal app when it is installed there. Mail shows in Nest on the PC only."
+   ]
+  },
+  {
+   "v": "0.33.0",
+   "date": "2026-12-29",
+   "title": "Audiobooks",
+   "items": [
+    "New: 🎧 Audiobooks, a button in Reader. Nest plays the audiobooks in a folder on your Synology (or, on a PC, in a folder on that computer) and shows them as a shelf with covers. It never changes the files.",
+    "It plays MP3, M4B, M4A, FLAC, OGG and Opus, with chapters, bookmarks, speed and a sleep timer. Audible files are locked to the Audible app, so Nest leaves those out.",
+    "Your place goes along between your PC and your phone when Nest syncs.",
+    "On the phone a book plays on with the screen off, with buttons on the lock screen and on your headphones. A phone call pauses it.",
+    "Download a book to listen without a connection.",
+    "Nest no longer locks itself while you are reading or listening. Once you stop, it locks as you set it in Settings."
+   ]
+  },
+  {
+   "v": "0.32.1",
+   "date": "2026-12-28",
+   "title": "Page stays inside its window",
+   "items": [
+    "Sometimes Nest drew its page much wider than its window, with a big empty space on the left and the rest cut off. Nest now notices this and puts it right by itself within about 20 seconds."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.32.0",
+   "date": "2026-12-27",
+   "title": "Attach files",
+   "items": [
+    "Pages, daily notes and tasks have a 📎 Attach button for pictures, documents, code or any other file, up to 50 MB each. You can still paste a picture or drop files in.",
+    "Attached code and text files open right inside Nest, with a Copy button. Nest never starts an attached program or script.",
+    "Click a picture in a note to see it large.",
+    "The assistant has a 📎 too. Give it pictures, PDFs, Word, Excel and PowerPoint files, code or text, and ask about them. It can also put them on a page, a task or a daily note for you, with Undo.",
+    "What you attach goes to the AI you chose only when you press Send. It is not kept in Nest unless you ask for it to be filed."
+   ]
+  },
+  {
+   "v": "0.31.0",
+   "date": "2026-12-27",
+   "title": "Google Chat",
+   "items": [
+    "Connect the Google Chat of a work or school account in Settings → Connections. The steps are on the card.",
+    "Today has a Google Chat box with your latest conversations and what's unread. Open one to read, reply, answer in a thread or mark it read.",
+    "Turn a chat message into a task, with a button back to the chat, or add it to today's note.",
+    "Nest keeps no copy of your chats, sends only what you confirm, and the assistant sees only what you turn into a task or note."
+   ],
+   "only": "windows"
+  },
+  {
+   "v": "0.30.5",
+   "date": "2026-12-27",
+   "title": "Missing Calibre covers explained",
+   "items": [
+    "When no covers show in the Calibre library, Nest checks why and tells you, for example when only the book list was copied and not the books."
+   ]
+  },
+  {
+   "v": "0.30.4",
+   "date": "2026-12-27",
+   "title": "Opens a damaged Calibre book list",
+   "items": [
+    "When the copy of Calibre's book list is damaged or ends too early, Nest shows every book it can still read and says how many are missing."
+   ]
+  },
+  {
+   "v": "0.30.3",
+   "date": "2026-12-27",
+   "title": "Calibre library opens more reliably",
+   "items": [
+    "When only part of the Calibre book list arrives, or Calibre is saving it at that moment, Nest tries again by itself.",
+    "Choosing another library no longer drops the one that works. Nest opens the new one first and switches only when that succeeds.",
+    "When a library can't be opened, Nest says what is wrong: empty, cut short, damaged, or not a Calibre library.",
+    "Find shows how big each library is and when it last changed, with the biggest first.",
+    "Each device remembers its own library folder, and books added with Calibre-Web show up right away."
+   ]
+  },
+  {
+   "v": "0.30.2",
+   "date": "2026-12-26",
+   "title": "No more waiting forever for the assistant",
+   "items": [
+    "Gemini now uses Google's newer model, Helium. When Google is too busy to answer, Nest asks a second model by itself, and says so if neither answers.",
+    "The assistant shows how long it has been waiting, and has a Stop button.",
+    "New chat works while an answer is still on its way.",
+    "You can add time without saying when it started: “add 15 minutes to the Miller project”."
+   ]
+  },
+  {
+   "v": "0.30.1",
+   "date": "2026-12-26",
+   "title": "Gemini fix",
+   "items": [
+    "After an answer from Gemini was cut short, every later question in that chat failed with an error about \"function call turn\". Those chats now carry on."
+   ]
+  },
+  {
+   "v": "0.30.0",
+   "date": "2026-12-26",
+   "title": "Money on the phone",
+   "items": [
+    "The Money tab is on the phone too: what you can spend, how much you can pay on your cards, savings buckets, budget, transactions and accounts.",
+    "Home on the phone shows the You can spend number. Turn it off in Money → Settings.",
+    "Changes go both ways when you sync. Your PC still gets the bank updates, and the bank connection never comes to the phone.",
+    "Money on the phone is encrypted and needs Nest's password lock, the same as on the PC."
+   ],
+   "only": "android"
+  },
+  {
+   "v": "0.29.0",
+   "date": "2026-12-26",
+   "title": "Money",
+   "items": [
+    "A new Money tab on the PC: transactions, budget, accounts, net worth and the bills that repeat.",
+    "You can spend: what is left until payday after bills, savings and card payments, and how much you can pay on your cards. Show the math explains it, and it is an estimate, so check your bank before a big payment.",
+    "Savings buckets, like Christmas, Vacation and Emergency, with a goal and a date.",
+    "Import CSV files from your bank or budget app, or get automatic bank updates through SimpleFIN, a paid service you sign up for yourself. Nest never sees your bank passwords.",
+    "Money needs the password lock, and it is stored encrypted in its own file. Search, the assistant and Hark cannot see it. An Ask tab for questions about your money is off until you turn it on, and says what it sends to the AI you chose.",
+    "Don't want the tab? Turn it off in Settings → Layout."
+   ],
+   "only": "windows"
+  },
   {
    "v": "0.28.0",
    "date": "2026-12-25",
@@ -207,161 +401,6 @@
    "title": "Adjustable panes",
    "items": [
     "Resize, move or hide the panes in Tasks and Calendar."
-   ]
-  },
-  {
-   "v": "0.16.0",
-   "date": "2026-12-16",
-   "title": "Tasks and planning",
-   "items": [
-    "A new Tasks screen with your lists and today's calendar, and Plan my day."
-   ]
-  },
-  {
-   "v": "0.15.1",
-   "date": "2026-12-15",
-   "title": "Calendar planning",
-   "items": [
-    "Tasks without a time wait in a panel beside the calendar, ready to drag in.",
-    "Move time to another project just once."
-   ]
-  },
-  {
-   "v": "0.15.0",
-   "date": "2026-12-15",
-   "title": "CalDAV tasks",
-   "items": [
-    "Connect to-do lists from any CalDAV account.",
-    "Fixed an error on the assistant's second message."
-   ]
-  },
-  {
-   "v": "0.14.0",
-   "date": "2026-12-15",
-   "title": "Time: goals and recaps",
-   "items": [
-    "Goals, breaks, Pomodoro, trends, billing rates and a daily recap with tips."
-   ]
-  },
-  {
-   "v": "0.13.0",
-   "date": "2026-12-15",
-   "title": "Todoist, TickTick and Capacities",
-   "items": [
-    "Keep Todoist or TickTick connected, or copy them in once. Bring in Capacities."
-   ]
-  },
-  {
-   "v": "0.12.1",
-   "date": "2026-12-15",
-   "title": "Inbox folder",
-   "items": [
-    "Files in the inbox folder can add meals, groceries, collection entries and calendar events."
-   ]
-  },
-  {
-   "v": "0.12.0",
-   "date": "2026-12-15",
-   "title": "My Journal connection",
-   "items": [
-    "Your My Journal entries show in Nest as read-only copies, if you turn it on.",
-    "Fixed the inbox folder stopping after the window was closed."
-   ]
-  },
-  {
-   "v": "0.11.1",
-   "date": "2026-12-15",
-   "title": "New day and time reports",
-   "items": [
-    "Screens move to the new day by themselves.",
-    "Time reports as PDF or CSV."
-   ]
-  },
-  {
-   "v": "0.11.0",
-   "date": "2026-12-15",
-   "title": "Browser extensions",
-   "items": [
-    "Save pages, highlights, screenshots, recipes, notes and tasks from Chrome, Edge or Firefox."
-   ],
-   "only": "windows"
-  },
-  {
-   "v": "0.10.0",
-   "date": "2026-12-15",
-   "title": "Calendar events, Littlebird, zoom",
-   "items": [
-    "Add and delete calendar events, with reminders.",
-    "Send a page or task to Littlebird. Nest never reads Littlebird.",
-    "Ctrl + and Ctrl − zoom on the PC."
-   ]
-  },
-  {
-   "v": "0.9.2",
-   "date": "2026-12-15",
-   "title": "Files and ClickUp Chat",
-   "items": [
-    "Paste or attach pictures and files in notes.",
-    "ClickUp Chat on Today."
-   ]
-  },
-  {
-   "v": "0.9.1",
-   "date": "2026-12-15",
-   "title": "Night light",
-   "items": [
-    "Warmer, dimmer pages in the reader at night.",
-    "Cleaner time numbers."
-   ]
-  },
-  {
-   "v": "0.9.0",
-   "date": "2026-12-14",
-   "title": "BirdBrain Mail",
-   "items": [
-    "See unread mail on Today and turn emails into tasks or notes."
-   ],
-   "only": "windows"
-  },
-  {
-   "v": "0.8.0",
-   "date": "2026-12-14",
-   "title": "Time tracking",
-   "items": [
-    "See where your time goes, with focus sessions and break reminders."
-   ]
-  },
-  {
-   "v": "0.7.6",
-   "date": "2026-12-14",
-   "title": "Fabric",
-   "items": [
-    "Bring in your notes and bookmarks from Fabric."
-   ],
-   "only": "windows"
-  },
-  {
-   "v": "0.7.5",
-   "date": "2026-12-14",
-   "title": "Tabs",
-   "items": [
-    "Keep several pages open at once."
-   ]
-  },
-  {
-   "v": "0.7.4",
-   "date": "2026-12-14",
-   "title": "Link mentions",
-   "items": [
-    "Turn plain mentions of a page into links, one by one or all together."
-   ]
-  },
-  {
-   "v": "0.7.3",
-   "date": "2026-12-14",
-   "title": "Automations and forms",
-   "items": [
-    "Set fields, add tasks or show a message when something changes. Forms for quick entries."
    ]
   }
  ]
