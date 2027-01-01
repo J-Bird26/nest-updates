@@ -1,12 +1,24 @@
 {
  "app": "nest",
  "windows": {
-  "version": "0.35.0"
+  "version": "0.36.0"
  },
  "android": {
-  "version": "0.35.2"
+  "version": "0.36.0"
  },
  "notes": [
+  {
+   "v": "0.36.0",
+   "date": "2026-12-31",
+   "title": "Time rules that catch less by mistake",
+   "items": [
+    "New in ⏱ Time → Rules & settings: 🔎 Find words that catch too much. It shows which words and rules put time on a project that you then changed by hand, or that was social media, videos or games. \"Make it narrower…\" helps you fix them.",
+    "Give a project words that rule it out, in \"but not when it has…\".",
+    "New list: Personal apps & websites. Time there never goes on a project by itself, whatever the words and rules say. You can still put it on one in 🧹 Review.",
+    "Words in window titles now count only from the start of a word, and words of up to three letters only as a whole word. So \"art\" no longer catches \"chart\" or \"article\". This can change how your time of the last days is sorted. What you approved in a review stays as it is.",
+    "The review now uses the project you picked for a focus session, and it says which word or rule a suggestion comes from."
+   ]
+  },
   {
    "v": "0.35.2",
    "date": "2026-12-31",
@@ -402,15 +414,6 @@
     "The phone reminds you about habits even when Nest isn't open."
    ],
    "only": "android"
-  },
-  {
-   "v": "0.18.1",
-   "date": "2026-12-16",
-   "title": "Tab bar on any side",
-   "items": [
-    "Put the tabs on the left, right, top or bottom.",
-    "Checking off a task no longer jumps to the top of the page."
-   ]
   }
  ]
 }
