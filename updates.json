@@ -1,12 +1,48 @@
 {
  "app": "nest",
  "windows": {
-  "version": "0.34.5"
+  "version": "0.35.0"
  },
  "android": {
-  "version": "0.34.5"
+  "version": "0.35.2"
  },
  "notes": [
+  {
+   "v": "0.35.2",
+   "date": "2026-12-31",
+   "title": "The menus come when you tap",
+   "items": [
+    "In an open book, slow taps and taps where your finger slides a little were often ignored, so the menus did not come. Now they count.",
+    "Two more ways to the menus: swipe up or down on the page, or swipe in from the top or bottom edge of the screen, which also brings the phone's own back button.",
+    "A tap on a highlight opens its box again."
+   ],
+   "only": "android"
+  },
+  {
+   "v": "0.35.1",
+   "date": "2026-12-30",
+   "title": "A number pad for your PIN",
+   "items": [
+    "If you lock Nest with a PIN, the phone now brings up the number pad instead of the whole keyboard.",
+    "Nest finds out that it is a PIN when you type it. So the first time after this update you may still see the whole keyboard, and from then on the number pad.",
+    "A password with letters keeps the whole keyboard, and so does the recovery key. You can switch between the two on the lock screen."
+   ],
+   "only": "android"
+  },
+  {
+   "v": "0.35.0",
+   "date": "2026-12-30",
+   "title": "Review your day, and smarter time rules",
+   "items": [
+    "New in ⏱ Time: 🧹 Review. Nest cuts your day into blocks and suggests a project for each, from your rules, your calendar and what you chose before. Approve it or pick another one.",
+    "When you pick a different project, \"Always do this…\" turns your answer into a rule.",
+    "Rules can now have several conditions and exceptions, such as \"the website has this and the title has that, except when it has this\".",
+    "Before you save a rule, Nest shows what it would change in your last two weeks.",
+    "Write 📝 Cleanup instructions once, in your own words. The AI follows them when it suggests projects or rules, and the assistant follows them when it cleans up your time.",
+    "The AI is only asked about a review when you click, unless you switch on that it may do so by itself. Nothing it suggests counts until you approve it.",
+    "Each device reviews its own time, because window titles stay on the device. Update your other devices too, so they use the new rules."
+   ]
+  },
   {
    "v": "0.34.5",
    "date": "2026-12-30",
@@ -374,33 +410,6 @@
    "items": [
     "Put the tabs on the left, right, top or bottom.",
     "Checking off a task no longer jumps to the top of the page."
-   ]
-  },
-  {
-   "v": "0.18.0",
-   "date": "2026-12-16",
-   "title": "ChatGPT and your own tabs",
-   "items": [
-    "Choose Claude or ChatGPT for the assistant.",
-    "Rename, recolor and reorder tabs, and give them your own icons.",
-    "Screens fit the phone better."
-   ]
-  },
-  {
-   "v": "0.17.0",
-   "date": "2026-12-16",
-   "title": "Widgets and Habits",
-   "items": [
-    "Widgets: calculator, sticky notes, timer, weather, unit converter, quote of the day and more.",
-    "Habits: streaks, targets, calendar events, statistics and reports."
-   ]
-  },
-  {
-   "v": "0.16.1",
-   "date": "2026-12-16",
-   "title": "Adjustable panes",
-   "items": [
-    "Resize, move or hide the panes in Tasks and Calendar."
    ]
   }
  ]
